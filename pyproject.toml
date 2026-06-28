@@ -1,0 +1,6 @@
+[tool.ruff]
+# L'opció fix va a la secció global
+fix = true
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
